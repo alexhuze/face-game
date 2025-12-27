@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Face Game</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<h1 id="title">Face Game</h1>
+<div class="language-selector">
+  <button class="btn" onclick="changeLanguage(this)">English</button>
+</div>
+<div class="game-container">
+  <div id="face">
+    <img src="images/monster-girl.png" usemap="#imgmap" width="495" height="504"/>
+    <map name="imgmap">
+      <area shape="rect" class="hair" coords="0,0,495,125" onclick="partName(this)" />
+      <area shape="rect" class="eyebrow" coords="130,130,220,180" onclick="partName(this)" />
+      <area shape="rect" class="eyebrow" coords="280,130,370,180" onclick="partName(this)" />
+      <area shape="rect" class="eye" coords="280,180,410,250" onclick="partName(this)" />
+      <area shape="rect" class="eye" coords="120,180,220,250" onclick="partName(this)" />
+      <area shape="rect" class="nose" coords="225,240,275,280" onclick="partName(this)" />
+      <area shape="rect" class="mouth" coords="150,310,350,370" onclick="partName(this)" />
+      <area shape="rect" class="ear" coords="60,250,100,360" onclick="partName(this)" />
+      <area shape="rect" class="ear" coords="400,250,440,360" onclick="partName(this)" />
+      <area shape="rect" class="neck" coords="225,390,275,440" onclick="partName(this)" />
+      <area shape="rect" class="cheek" coords="110,250,150,360" onclick="partName(this)" />
+      <area shape="rect" class="cheek" coords="350,250,390,360" onclick="partName(this)" />
+      <area shape="rect" class="teeth" coords="150,280,350,310" onclick="partName(this)" />
+      <area shape="rect" class="forehead" coords="220,130,280,200" onclick="partName(this)" />
+    </map>
+  </div>
+<script src="js/main.js"></script>
+</body>
+
+</html>
